@@ -1,0 +1,4 @@
+【说明】
+此文件为“Evaluation-efficient quantum architecture search with ZX-calculus-based topological reuse”中 Sect.4.2-4.4 小节中相关实验的数据及参数设置。README.md 中的源文件 xxx_Gray.py 指的是本文算法 ZX-QAS，其他对照实验使用的参数与 ZX-QAS 一致。
+
+值得说明的是，由于预训练采用的随机采样的方法，最终优化的supernet和搜索出的最佳子网可能会不同。此文件中的参数只作为参考。
